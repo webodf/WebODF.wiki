@@ -1,3 +1,5 @@
+** Draft, please add comments or extend, to discussed more Oct. 21th and following **
+
 ## Merging Pull Requests to master
 
 1. Branches behind Pull Request (PR) should be rebased to latest master before merging the PR. Reason is that this avoids a hard to read history with lots of parallel branches.
