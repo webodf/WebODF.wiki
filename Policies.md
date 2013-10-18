@@ -4,4 +4,4 @@ Branches behind Pull Request should be rebased to latest master before merging t
 
 ## Closing Issues
 
-Usually one the person which opened an issue should close it. (github automatically closing issues screws that slightly)
+Usually the person who opened an issue should close it. (github automatically closing issues screws that slightly)
