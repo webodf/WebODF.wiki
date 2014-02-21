@@ -1,10 +1,10 @@
-** Draft, please add comments or extend, to discussed more Oct. 21th and following **
-
 ## Merging Pull Requests to master
 
 1. Branches behind Pull Request (PR) should be rebased to latest master before merging the PR. Reason is that this avoids a hard to read history with lots of parallel branches.
 
 2. Pull Request should be merged by pressing the "Merge" button in the github UI. Reasons are because that way the branch is "grouped" by the resulting merge commit and, more important, the merging commit message has some pointer to the related PR and the discussion that might have happened on the PR.
+
+3. Pull Request should be merged by the person which raised the PR. Reasons are because that allows that person to squash any fixup commits created during review and also rebase to latest master, if needed. And getting paid for his patch by satisfaction from pressing the "big green button".
 
 ## Commiting Directly to master
 
