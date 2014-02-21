@@ -4,7 +4,7 @@
 
 2. Pull Request should be merged by pressing the "Merge" button in the github UI. Reasons are because that way the branch is "grouped" by the resulting merge commit and, more important, the merging commit message has some pointer to the related PR and the discussion that might have happened on the PR.
 
-3. Pull Request should be merged by the person which raised the PR. Reasons are because that allows that person to squash any fixup commits created during review and also rebase to latest master, if needed. And getting paid for his patch by satisfaction from pressing the "big green button".
+3. Pull Request should be merged by the person which raised the PR. Reasons are because that enables that person to squash any fixup commits created during review, also rebase to latest master, if needed, and allows to do another possible update to the PR, if wanted. Most important: getting paid for his patch by satisfaction from pressing the "big green button", right.
 
 ## Commiting Directly to master
 
