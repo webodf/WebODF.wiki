@@ -12,6 +12,12 @@
 
 Commits that are considered to not need review can be committed directly to master, without doing some PR dance. Again they should be done against the latest master, so the history is a single thread.
 
+## Updating Pull Requests
+
+For PRs where review has started already, at least for larger ones any fixes and additions should be done by separate commits, so that reviewers can quickly see which updates have been made. This avoid having to re-read and understand the whole PR again if just some minor thing was changed.
+
+Such fixup commits would be done with explicit markers in the commit message that they are fixup commits and which other commit they will be squashed into. Once the review has been finished, the fixup commits would be squashed before the final merge is done.
+
 ## Closing Issues
 
 Usually the person who opened an issue should close it. (github automatically closing issues screws that slightly)
