@@ -4,6 +4,9 @@
   * Chrome
   * Firefox
 2. Make sure each product works:
+  * docnosis
+    * http://localhost:8124/programs/docnosis/index.html
+      * Load a local ODT file (via choose or drag-n-drop) and ensure it renders without error
   * viewer
     * ??Urls?
   * Wodo local texteditor
