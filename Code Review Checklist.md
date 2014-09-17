@@ -9,5 +9,7 @@
   * Wodo local texteditor
     * http://localhost:8124/build/wodotexteditor/localeditor.html
     * http://localhost:8124/build/wodotexteditor/texteditor.html
+      * Load at least one local file into each local editor and ensure the page renders without error
+      * Make a modification & undo/redo. Ensure cursor selection still works
   * HTML benchmark
     * http://localhost:8124/build/programs/benchmark/
