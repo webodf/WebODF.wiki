@@ -5,7 +5,9 @@
   * Chrome
   * Firefox
 2. Make sure each product works
+
 # Products
+
 ## Docnosis
 http://localhost:8124/programs/docnosis/index.html
   * Load a local ODT file (via choose or drag-n-drop) and ensure it renders without error
