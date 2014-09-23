@@ -45,6 +45,9 @@ If done for paragraphs behind an existing list, the new items are appended to th
 ### Turn one or multiple list-items into non-list text
 If done for items in middle of list, in LO results that original list gets split, but second list continues counting of the first one.
 
+### Switch list type between numbered and bulleted
+When the selection contains a list's items, clicking either one of the list buttons should change those list items to be either numbered or bulleted depending on what was chosen.  
+
 ### Merge two list items of the same list into one
 
 ### Merge two list items of different lists into one
