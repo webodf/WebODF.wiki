@@ -4,6 +4,8 @@ To get an idea what atomic operations are needed around list manipulations, typi
 
 Not sure if the current addressing system will be sufficient to support all operations needed, let's see. Possible workaround can be the xml:ids, but xml:id addresses alone will not be sufficient in OT with position-only ops.
 
+The design of the operations should possibly also include thinking about the possibility to create reverse operations, for the planned Undo/Redo-Mechanism.
+
 Possible elements of a list:
 ```xml
 <text:list text:continue-list="" text:continue-numbering="" text:style-name="" xml:id="">
@@ -63,3 +65,6 @@ yet to be thought about when there are lots of UI actions collected
 
 
 
+## Links to list-related operations of other projects
+
+### ?
